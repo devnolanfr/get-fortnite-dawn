@@ -197,4 +197,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Fortnite · Updated 2026-11-30 · Shared under the MIT License*
+*Fortnite · Updated 2026-12-01 · Shared under the MIT License*
